@@ -72,8 +72,3 @@ This project demonstrates:
 - Adjustable search depth
 - Performance benchmarking between Minimax and Alpha-Beta
 
----
-
-## Author
-
-**Yatharth Garg**
